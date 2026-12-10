@@ -1,0 +1,79 @@
+<UserControl x:Class="Haushaltsbuch.Wpf.Views.UebersichtView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <DockPanel Margin="16">
+
+        <!-- Monat wählen -->
+        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,12">
+            <Button Content="◀" ToolTip="Vorheriger Monat"
+                    Command="{Binding VorherigerMonatBefehl}"
+                    Style="{StaticResource NormalButton}" />
+            <TextBlock Text="{Binding MonatText}"
+                       Width="180" FontSize="18" FontWeight="SemiBold"
+                       TextAlignment="Center" VerticalAlignment="Center" />
+            <Button Content="▶" ToolTip="Nächster Monat" Margin="8,0,0,0"
+                    Command="{Binding NaechsterMonatBefehl}"
+                    Style="{StaticResource NormalButton}" />
+        </StackPanel>
+
+        <!-- Summen -->
+        <UniformGrid DockPanel.Dock="Top" Columns="3" Margin="-6,0,-6,12">
+            <Border Style="{StaticResource Karte}" Margin="6,0">
+                <StackPanel>
+                    <TextBlock Text="Einnahmen" Foreground="{StaticResource TextGrau}" />
+                    <TextBlock Text="{Binding Uebersicht.Einnahmen, StringFormat=C}"
+                               FontSize="24" FontWeight="SemiBold" Foreground="{StaticResource Akzent}" />
+                </StackPanel>
+            </Border>
+            <Border Style="{StaticResource Karte}" Margin="6,0">
+                <StackPanel>
+                    <TextBlock Text="Ausgaben" Foreground="{StaticResource TextGrau}" />
+                    <TextBlock Text="{Binding Uebersicht.Ausgaben, StringFormat=C}"
+                               FontSize="24" FontWeight="SemiBold" />
+                </StackPanel>
+            </Border>
+            <Border Style="{StaticResource Karte}" Margin="6,0">
+                <StackPanel>
+                    <TextBlock Text="Saldo" Foreground="{StaticResource TextGrau}" />
+                    <TextBlock Text="{Binding Uebersicht.Saldo, StringFormat=C}"
+                               FontSize="24" FontWeight="SemiBold" />
+                </StackPanel>
+            </Border>
+        </UniformGrid>
+
+        <!-- Eine Zeile pro Kategorie, rot bei überschrittenem Budget -->
+        <DataGrid ItemsSource="{Binding Uebersicht.Zeilen}" Style="{StaticResource Tabelle}">
+            <DataGrid.RowStyle>
+                <Style TargetType="DataGridRow">
+                    <Style.Triggers>
+                        <DataTrigger Binding="{Binding IstUeberschritten}" Value="True">
+                            <Setter Property="Background" Value="{StaticResource RotHell}" />
+                            <Setter Property="Foreground" Value="{StaticResource Rot}" />
+                            <Setter Property="FontWeight" Value="SemiBold" />
+                            <Setter Property="ToolTip" Value="Budget überschritten" />
+                        </DataTrigger>
+                    </Style.Triggers>
+                </Style>
+            </DataGrid.RowStyle>
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Kategorie" Width="*"
+                                    Binding="{Binding Kategorie}"
+                                    HeaderStyle="{StaticResource SpalteLinks}"
+                                    ElementStyle="{StaticResource ZelleLinks}" />
+                <DataGridTextColumn Header="Ausgaben" Width="160"
+                                    Binding="{Binding Ausgaben, StringFormat=C}"
+                                    HeaderStyle="{StaticResource SpalteRechts}"
+                                    ElementStyle="{StaticResource ZelleRechts}" />
+                <DataGridTextColumn Header="Budget" Width="160"
+                                    Binding="{Binding Budget, StringFormat=C, TargetNullValue=–}"
+                                    HeaderStyle="{StaticResource SpalteRechts}"
+                                    ElementStyle="{StaticResource ZelleRechts}" />
+                <DataGridTextColumn Header="Rest" Width="160"
+                                    Binding="{Binding Rest, StringFormat=C, TargetNullValue=–}"
+                                    HeaderStyle="{StaticResource SpalteRechts}"
+                                    ElementStyle="{StaticResource ZelleRechts}" />
+            </DataGrid.Columns>
+        </DataGrid>
+
+    </DockPanel>
+</UserControl>
