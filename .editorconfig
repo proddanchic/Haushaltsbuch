@@ -1,0 +1,49 @@
+# Coding-Standard, siehe docs/coding-standard.md
+root = true
+
+[*]
+charset = utf-8
+indent_style = space
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.{cs,xaml}]
+indent_size = 4
+
+[*.cs]
+# Namespaces ohne zusätzliche Einrückung, usings ganz oben
+csharp_style_namespace_declarations = file_scoped:warning
+csharp_using_directive_placement = outside_namespace:warning
+
+# Geschweifte Klammern sind Pflicht, auch bei nur einer Zeile
+csharp_prefer_braces = true:warning
+
+# Überflüssige usings melden
+dotnet_diagnostic.IDE0005.severity = suggestion
+
+# Private Felder beginnen mit einem Unterstrich: _bestand
+dotnet_naming_rule.private_felder.symbols = private_felder
+dotnet_naming_rule.private_felder.style = unterstrich
+dotnet_naming_rule.private_felder.severity = warning
+dotnet_naming_symbols.private_felder.applicable_kinds = field
+dotnet_naming_symbols.private_felder.applicable_accessibilities = private
+dotnet_naming_style.unterstrich.required_prefix = _
+dotnet_naming_style.unterstrich.capitalization = camel_case
+
+# Ausnahme: Konstanten und statische Felder werden großgeschrieben
+dotnet_naming_rule.konstanten.symbols = konstanten
+dotnet_naming_rule.konstanten.style = gross
+dotnet_naming_rule.konstanten.severity = warning
+dotnet_naming_rule.konstanten.priority = 1
+dotnet_naming_symbols.konstanten.applicable_kinds = field
+dotnet_naming_symbols.konstanten.applicable_accessibilities = private
+dotnet_naming_symbols.konstanten.required_modifiers = const
+dotnet_naming_rule.statische_felder.symbols = statische_felder
+dotnet_naming_rule.statische_felder.style = gross
+dotnet_naming_rule.statische_felder.severity = warning
+dotnet_naming_rule.statische_felder.priority = 2
+dotnet_naming_symbols.statische_felder.applicable_kinds = field
+dotnet_naming_symbols.statische_felder.applicable_accessibilities = private
+dotnet_naming_symbols.statische_felder.required_modifiers = static
+dotnet_naming_style.gross.capitalization = pascal_case
+dotnet_naming_rule.private_felder.priority = 3

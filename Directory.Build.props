@@ -1,0 +1,6 @@
+<Project>
+  <!-- Gilt für alle Projekte: prüft den Coding-Standard aus .editorconfig bei jedem Build. -->
+  <PropertyGroup>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Haushaltsbuch.Core/Haushaltsbuch.Core.csproj" />
+    <Project Path="src/Haushaltsbuch.Wpf/Haushaltsbuch.Wpf.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Haushaltsbuch.Tests/Haushaltsbuch.Tests.csproj" />
+  </Folder>
+</Solution>
