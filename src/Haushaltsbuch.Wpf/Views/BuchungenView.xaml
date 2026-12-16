@@ -1,0 +1,48 @@
+<UserControl x:Class="Haushaltsbuch.Wpf.Views.BuchungenView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <DockPanel Margin="16">
+
+        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,12">
+            <Button Content="Neue Buchung"
+                    Command="{Binding NeuBefehl}"
+                    Style="{StaticResource HauptButton}" />
+            <Button Content="Ändern"
+                    Command="{Binding AendernBefehl}"
+                    IsEnabled="{Binding HatAuswahl}"
+                    Style="{StaticResource NormalButton}" />
+            <Button Content="Löschen"
+                    Command="{Binding LoeschenBefehl}"
+                    IsEnabled="{Binding HatAuswahl}"
+                    Style="{StaticResource NormalButton}" />
+        </StackPanel>
+
+        <DataGrid ItemsSource="{Binding Buchungen}"
+                  SelectedItem="{Binding Auswahl}"
+                  Style="{StaticResource Tabelle}">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Datum" Width="110"
+                                    Binding="{Binding Datum, StringFormat=dd.MM.yyyy}"
+                                    HeaderStyle="{StaticResource SpalteLinks}"
+                                    ElementStyle="{StaticResource ZelleLinks}" />
+                <DataGridTextColumn Header="Art" Width="110"
+                                    Binding="{Binding Art}"
+                                    HeaderStyle="{StaticResource SpalteLinks}"
+                                    ElementStyle="{StaticResource ZelleLinks}" />
+                <DataGridTextColumn Header="Kategorie" Width="160"
+                                    Binding="{Binding Kategorie}"
+                                    HeaderStyle="{StaticResource SpalteLinks}"
+                                    ElementStyle="{StaticResource ZelleLinks}" />
+                <DataGridTextColumn Header="Beschreibung" Width="*"
+                                    Binding="{Binding Beschreibung}"
+                                    HeaderStyle="{StaticResource SpalteLinks}"
+                                    ElementStyle="{StaticResource ZelleLinks}" />
+                <DataGridTextColumn Header="Betrag" Width="140"
+                                    Binding="{Binding Betrag, StringFormat=C}"
+                                    HeaderStyle="{StaticResource SpalteRechts}"
+                                    ElementStyle="{StaticResource ZelleRechts}" />
+            </DataGrid.Columns>
+        </DataGrid>
+
+    </DockPanel>
+</UserControl>
