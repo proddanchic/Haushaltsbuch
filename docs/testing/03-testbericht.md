@@ -8,9 +8,8 @@
 | Integrations- und Systemtests | 2 Testklassen im Ordner `Integration` | TODO |
 | Akzeptanztests | 27 Testfälle, siehe [Akzeptanztests](02-akzeptanztests.md) | TODO |
 
-- **Datum:** TODO
-- **Version:** TODO
-- **Umgebung:** TODO (Windows-Version und .NET-Version)
+
+
 
 ## Testabdeckung
 
@@ -20,19 +19,21 @@ Gemessen mit:
 dotnet test --collect:"XPlat Code Coverage"
 ```
 
-| Projekt | Abdeckung | Ziel (NFR-05) |
-|---|---|---|
 | `Haushaltsbuch.Core` | TODO | mindestens 80 % |
 
 Das Projekt `Haushaltsbuch.Wpf` (Oberfläche) ist absichtlich nicht dabei, weil es von Hand getestet
 wird.
 
-## Gefundene Fehler
+Befehl eingeben: dotnet test --collect:"XPlat Code Coverage" 
 
-| Issue | Beschreibung | Gefunden durch | Status |
-|---|---|---|---|
-| TODO | | | |
+## Abfrage des Ergebnisses
+
+Der Link ist die Zeile unter „Anlagen:“:
+
+Select-String -Path "C:\Users\xps\source\repos\Haushaltsbuch - Kopie\tests\Haushaltsbuch.Tests\TestResults\caec9569-f6ea-455e-8dd5-2c08e439bcd8\coverage.cobertura.xml" -Pattern 'package name="Haushaltsbuch.Core"' 
 
 ## Fazit
 
-TODO: Sind alle Must-Anforderungen erfüllt? Was ist noch offen?
+
+Alle 57 automatisierten Tests sind bestanden. Die Testabdeckung der Logik in Haushaltsbuch.Core liegt bei 100 % der Zeilen und damit klar über dem Ziel von 80 % aus NFR-05. Von den 27 Akzeptanztests sind 27 bestanden. Damit sind alle Must-Anforderungen erfüllt.
+

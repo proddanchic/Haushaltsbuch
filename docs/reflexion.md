@@ -13,10 +13,11 @@ und musste nicht bei null anfangen. Insgesamt lief das Projekt deshalb ganz gut.
 
 ## Was würde ich anders machen?
 
-Beim nächsten Mal würde ich das Projekt kleinschrittiger angehen. Ich hatte sehr früh ein komplettes Grundgerüst,
-und das klingt erst einmal gut. Der Nachteil ist aber, dass man trotzdem alles selbst durcharbeiten und testen muss,
-um zu wissen, ob der Code wirklich funktioniert. Weil sehr viel auf einmal da war, hat mir dabei oft die Übersicht gefehlt.
+Beim nächsten Mal würde ich das Projekt früher starten und mir mehr Zeit für die Entwicklung der
+Grundstruktur nehmen. Mit Hilfe der KI hatte ich relativ schnell eine komplette Struktur und das klingt erst einmal gut. Der Nachteil ist aber, dass man trotzdem alles selbst durcharbeiten und testen muss,
+um zu wissen, ob der Code wirklich funktioniert. Weil sehr viel auf einmal da war, hat mir dabei oft die Übersicht gefehlt. 
 Ich wusste nicht immer genau, welcher Teil was macht und wo ich mit dem Prüfen anfangen soll.
+Außerdem müsste ich das commiten und pushen auf Git konsequent durchziehen, da es eine gute Übersicht über das Projekt verschafft.
 
 Besser wäre es gewesen, eine Funktion nach der anderen zu bauen und jede direkt zu testen, bevor die nächste dazukommt.
 So hätte ich immer gewusst, was schon funktioniert und was nicht, und das Projekt wäre Schritt für Schritt gewachsen.
@@ -29,8 +30,7 @@ wiedergefunden habe, wurde mir klar, wie alles zusammenhängt.
 ## Welche Artefakte haben am meisten geholfen und warum?
 
 Am meisten geholfen hat mir am Ende das Klassendiagramm. Auch wenn es am Anfang Zeit gekostet hat,
-konnte ich damit später schneller sehen, in welcher Datei welche Aufgabe liegt. Gerade weil der Code a
-uf viele kleine Dateien verteilt ist, war das Diagramm eine gute Orientierung.
+konnte ich damit später schneller sehen, in welcher Datei welche Aufgabe liegt. Gerade weil der Code auf viele kleine Dateien verteilt ist, war das Diagramm eine gute Orientierung.
 
 Geholfen haben auch die Tests. Mit ihnen konnte ich prüfen, ob der Code, den Claude geschrieben hat,
 wirklich das macht, was er soll. Das passt zu dem, was ich über die Arbeit mit KI gelernt habe:
@@ -42,8 +42,9 @@ Dadurch bleibt der Code einheitlich, auch wenn ein großer Teil davon von der KI
 ## Wie war die Arbeit mit KI?
 
 Die Arbeit mit der KI war insgesamt sehr gut. Ich hätte nicht gedacht, dass Claude inzwischen so viel Arbeit abnehmen kann,
-ohne dass man groß etwas verbessern muss. Teilweise hat Claude Dinge sogar besser hinbekommen, als ich es selbst geschafft hätte,
-und vor allem viel schneller. Dass man so ein Projekt in so kurzer Zeit umsetzen kann, hat mich wirklich überrascht.
+ohne dass man groß etwas verbessern muss. Teilweise hat Claude Dinge sogar besser hinbekommen, als ich es selbst geschafft hätte, und vor allem viel schneller.
+ Dass man so ein Projekt in so kurzer Zeit umsetzen kann, hat mich wirklich überrascht.
+ Die KI hat mir auch sehr viel geholfen, Git besser zu verstehen. Ich hatte schon öfters Projekte gehabt, aber diese waren immer alle Lokal auf dem Rechner. Somit musste ich die Funktionsweise von Git nochmal auffrischen und wie ich überhaupt commite und pushe. 
 
 Gelernt habe ich dabei aber auch, dass man als Mensch trotzdem verstehen muss, was im Code passiert.
 Nur so kann man prüfen, ob das, was Claude macht, überhaupt Sinn ergibt und zur Aufgabe passt.

@@ -46,7 +46,6 @@ dotnet test
 | Entwurf | [docs/design](docs/design) |
 | Tests | [docs/testing](docs/testing) |
 | Traceability-Matrix | [docs/traceability.md](docs/traceability.md) |
-| Änderungsanforderung | [docs/change-request.md](docs/change-request.md) |
 | Coding-Standard | [docs/coding-standard.md](docs/coding-standard.md) |
 | KI-Nutzung | [docs/ki-nutzung.md](docs/ki-nutzung.md) |
 | Reflexion | [docs/reflexion.md](docs/reflexion.md) |
