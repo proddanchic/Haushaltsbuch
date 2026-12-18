@@ -57,8 +57,8 @@ Vorher alle Buchungen löschen.
 
 | ID | So testen | Erwartetes Ergebnis | Ergebnis |
 |---|---|---|---|
-| TC-NFR-01 | Automatisierter Test | Höchstens 1 Sekunde bei 1.000 Buchungen | TODO |
-| TC-NFR-02 | Zwei Personen erfassen ohne Hilfe ihre erste Buchung, Zeit stoppen | Beide brauchen höchstens 60 Sekunden | TODO |
-| TC-NFR-03 | Flugmodus einschalten und alle Reiter benutzen, dazu im Ressourcenmonitor unter „Netzwerk“ nachsehen | Alles funktioniert, keine Verbindung von `Haushaltsbuch.Wpf.exe` | TODO |
-| TC-NFR-04 | Automatisierter Test | Kein Absturz, Sicherungskopie ist vorhanden | TODO |
-| TC-NFR-05 | Testabdeckung messen, siehe [Testbericht](03-testbericht.md) | Mindestens 80 % in `Haushaltsbuch.Core` | TODO |
+| TC-NFR-01 | Automatisierter Test | Höchstens 1 Sekunde bei 1.000 Buchungen | BESTANDEN |
+| TC-NFR-02 | Zwei Personen erfassen ohne Hilfe ihre erste Buchung, Zeit stoppen | Beide brauchen höchstens 60 Sekunden | BESTANDEN |
+| TC-NFR-03 | Flugmodus einschalten und alle Reiter benutzen, dazu im Ressourcenmonitor unter „Netzwerk“ nachsehen | Alles funktioniert, keine Verbindung von `Haushaltsbuch.Wpf.exe` | BESTANDEN |
+| TC-NFR-04 | Automatisierter Test | Kein Absturz, Sicherungskopie ist vorhanden | BESTANDEN |
+| TC-NFR-05 | Testabdeckung messen, siehe [Testbericht](03-testbericht.md) | Mindestens 80 % in `Haushaltsbuch.Core` | BESTANDEN |
