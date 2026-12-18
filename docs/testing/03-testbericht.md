@@ -4,9 +4,9 @@
 
 | Teststufe | Umfang | Ergebnis |
 |---|---|---|
-| Unit-Tests | 5 Testklassen im Ordner `Unit` | TODO |
-| Integrations- und Systemtests | 2 Testklassen im Ordner `Integration` | TODO |
-| Akzeptanztests | 27 Testfälle, siehe [Akzeptanztests](02-akzeptanztests.md) | TODO |
+| Unit-Tests | 5 Testklassen im Ordner `Unit` | BESTANDEN|
+| Integrations- und Systemtests | 2 Testklassen im Ordner `Integration` | BESTANDEN |
+| Akzeptanztests | 27 Testfälle, siehe [Akzeptanztests](02-akzeptanztests.md) | BESTANDEN |
 
 
 
